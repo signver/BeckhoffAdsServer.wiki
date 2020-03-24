@@ -6,11 +6,11 @@ This is a wrapper of the Beckhoff `TcAdsServer` base class, allowing the usage o
 `namespace Poh.PLC.Beckhoff.ADS` 
 The `Server` object is the go-to object to be instantiated in the main program. It converts the requests into the `AdsContext` object. The `AdsContext` is passed on to the middleware to be handled accordingly.
 
-`Server _server = new Server(port, name);` 
+`Server _server = new Server(port, name);
 
-`_server.Use(myMiddleware);`
+_server.Use(myMiddleware);
 
-`_server.Start();`    
+_server.Start();`  
 
 # Middleware
 `namespace Poh.PLC.Beckhoff.ADS.Extensions`
